@@ -1,0 +1,50 @@
+# WordPress específico
+wp-config.php
+wp-content/uploads/
+wp-content/backup/
+wp-content/cache/
+wp-content/logs/
+
+# Archivos de configuración sensible
+.env
+.env.local
+*.key
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node/NPM (si aplica)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer
+vendor/
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~
+
+# Archivos de log de credenciales
+credenciales*.txt
+**/credenciales.log
+
+# Archivos personales no versionados
+notas-personales.md
+test-local.php
+pruebas/
+
+# Directorios ignorados (pero permitir sus archivos legítimos)
+!wp-content/logs/.gitkeep
