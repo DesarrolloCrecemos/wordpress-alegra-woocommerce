@@ -33,13 +33,13 @@ if (!defined('ABSPATH')) {
 // CONFIGURACIÓN DE APIS
 // ==========================
 // Credenciales Alegra (las mismas del otro archivo)
-define('ALEGRA_SYNC_EMAIL', 'contafarmaciase@gmail.com');
-define('ALEGRA_SYNC_TOKEN', '6ea32961cece85506de1');
+define('ALEGRA_SYNC_EMAIL', getenv('ALEGRA_SYNC_EMAIL') ?: 'TU_EMAIL@tu-empresa.com');
+define('ALEGRA_SYNC_TOKEN', getenv('ALEGRA_SYNC_TOKEN') ?: 'TU_TOKEN_API');
 
 // Credenciales WooCommerce (CAMBIAR POR LAS TUYAS)
-define('WOOCOMMERCE_API_URL', 'https://gastrofarma.co/'); // Cambiar por tu dominio
-define('WOOCOMMERCE_CONSUMER_KEY', 'ck_ab530bd53043d873452e602ac3198d0043fbe085'); // Tu Consumer Key
-define('WOOCOMMERCE_CONSUMER_SECRET', 'cs_7be7cc0326cf1df1ee1193087455fd5b08136d1b'); // Tu Consumer Secret
+define('WOOCOMMERCE_API_URL', getenv('WOOCOMMERCE_API_URL') ?: 'https://tu-tienda.com/');
+define('WOOCOMMERCE_CONSUMER_KEY', getenv('WOOCOMMERCE_CONSUMER_KEY') ?: 'ck_tu_consumer_key');
+define('WOOCOMMERCE_CONSUMER_SECRET', getenv('WOOCOMMERCE_CONSUMER_SECRET') ?: 'cs_tu_consumer_secret');
 
 // Configuración de sincronización
 define('SYNC_MODO_TESTING', true); // PRODUCCIÓN: cambiar a false

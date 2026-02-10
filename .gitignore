@@ -8,7 +8,10 @@ wp-content/logs/
 # Archivos de configuración sensible
 .env
 .env.local
+.env.*
 *.key
+config.php
+plugins/*/includes/config.php
 
 # Archivos de sistema operativo
 .DS_Store

@@ -4,8 +4,8 @@
 // ==========================
 define('AUTH_HEADER', 'Authorization: Basic ');
 define('CONTENT_TYPE_HEADER', "Content-Type: application/json\r\n");
-define('ALEGRA_EMAIL', 'contafarmaciase@gmail.com');
-define('ALEGRA_TOKEN', '6ea32961cece85506de1');
+define('ALEGRA_EMAIL', getenv('ALEGRA_EMAIL') ?: 'TU_EMAIL@tu-empresa.com');
+define('ALEGRA_TOKEN', getenv('ALEGRA_TOKEN') ?: 'TU_TOKEN_API');
 
 // ==========================
 // LOG BÁSICO SOLO PARA RESPUESTA DE AJUSTE

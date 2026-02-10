@@ -14,8 +14,8 @@ if (!defined('ABSPATH')) {
 // ==========================
 // CREDENCIALES ALEGRA
 // ==========================
-define('ALEGRA_FACTURAS_EMAIL', 'contafarmaciase@gmail.com');
-define('ALEGRA_FACTURAS_TOKEN', '6ea32961cece85506de1');
+define('ALEGRA_FACTURAS_EMAIL', getenv('ALEGRA_FACTURAS_EMAIL') ?: 'TU_EMAIL@tu-empresa.com');
+define('ALEGRA_FACTURAS_TOKEN', getenv('ALEGRA_FACTURAS_TOKEN') ?: 'TU_TOKEN_API');
 define('ALEGRA_AUTH_HEADER', 'Authorization: Basic ');
 define('ALEGRA_CONTENT_TYPE', "Content-Type: application/json\r\n");
 
